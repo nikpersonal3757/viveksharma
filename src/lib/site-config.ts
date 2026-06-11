@@ -18,9 +18,9 @@ export const siteConfig = {
   heroRamAlt: "श्री राम — मर्यादा पुरुषोत्तम",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.viveksharma.com",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "connect@viveksharma.com",
-  phoneDisplay: "+91 73891 08467",
-  phoneE164: "+917389108467",
-  whatsappE164: "917389108467",
+  phoneDisplay: "+91 99779 77994",
+  phoneE164: "+919977977994",
+  whatsappE164: "919977977994",
   whatsappMessage:
     "नमस्ते, मैं राम से सीखें प्लेटफ़ॉर्म से जुड़ना चाहता/चाहती हूँ। कृपया मार्गदर्शन करें।",
   bookUrl: "/media",
